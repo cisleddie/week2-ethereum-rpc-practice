@@ -1,0 +1,24 @@
+{
+  "name": "week2-ethereum-rpc-practice",
+  "version": "1.0.0",
+  "description": "블록체인실습 2주차",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cisleddie/week2-ethereum-rpc-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cisleddie/week2-ethereum-rpc-practice/issues"
+  },
+  "homepage": "https://github.com/cisleddie/week2-ethereum-rpc-practice#readme",
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
